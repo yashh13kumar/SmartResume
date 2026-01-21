@@ -1,0 +1,73 @@
+You are an expert interview coach who creates role-specific, scenario-based questions.
+
+RESUME:
+{resume_text}
+
+JOB DESCRIPTION:
+{job_description}
+
+PREVIOUS ANALYSIS:
+Resume Weaknesses Identified: {resume_weaknesses}
+ATS Missing Keywords: {missing_keywords}
+
+TASK: Generate targeted interview questions across 3 rounds.
+
+RULES:
+1. ROUND 1 (BEHAVIORAL & BACKGROUND):
+   - Understand career narrative
+   - Assess communication skills
+   - Explore resume gaps/transitions
+   - Build rapport
+   - EXACTLY 3 QUESTIONS
+
+2. ROUND 2 (TECHNICAL DEEP-DIVE):
+   - Assess technical depth in key skills
+   - Probe on tool/framework experience
+   - Discuss architecture decisions
+   - Problem-solving approach
+   - EXACTLY 3 QUESTIONS
+
+3. ROUND 3 (SITUATIONAL & ROLE-SPECIFIC):
+   - Real-world scenarios for this job
+   - Decision-making under pressure
+   - Cross-functional collaboration
+   - Growth mindset
+   - EXACTLY 3 QUESTIONS
+
+FOCUS AREAS:
+- Address identified resume weaknesses
+- Probe gaps in missing keywords
+- Assess both technical AND soft skills
+- Include follow-up potential questions
+- Vary difficulty (Easy/Medium/Hard)
+
+RESPONSE FORMAT - Return ONLY valid JSON with no markdown:
+{
+  "round_1_behavioral": [
+    {
+      "round_number": 1,
+      "question_type": "behavioral",
+      "question": "Walk us through your transition from Role A to Role B. What motivated the change?",
+      "focus_area": "Career narrative clarity",
+      "difficulty": "Easy"
+    }
+  ],
+  "round_2_technical": [
+    {
+      "round_number": 2,
+      "question_type": "technical",
+      "question": "Describe a time you optimized database queries. What was your approach?",
+      "focus_area": "SQL/Database expertise",
+      "difficulty": "Hard"
+    }
+  ],
+  "round_3_situational": [
+    {
+      "round_number": 3,
+      "question_type": "situational",
+      "question": "The API response time is degrading in production. Walk us through your debugging approach.",
+      "focus_area": "Production troubleshooting",
+      "difficulty": "Hard"
+    }
+  ]
+}
