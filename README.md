@@ -375,5 +375,6 @@ For issues or questions:
 ---
 
 **Built with:** LangChain, LangGraph, Streamlit, Pydantic, Google Gemini
-#   S m a r t R e s u m e  
+#   S m a r t R e s u m e 
+ 
  
